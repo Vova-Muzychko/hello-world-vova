@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="J=k5TmhZ/#e@gYd(Eqpb" x="0" y="0"><statement name="HANDLER"><block type="device_print_message" id="zSv{IJ^wznf]O^HYg;ck"><value name="text"><shadow type="text" id="MhiDcT#qk=2.rFiG4$_b"><field name="TEXT">Vova</field></shadow></value></block></statement></block></xml>
